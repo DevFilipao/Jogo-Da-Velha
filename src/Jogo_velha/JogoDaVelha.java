@@ -17,7 +17,7 @@ public class JogoDaVelha {
         boolean fimDeJogo = false;
 
         System.out.println("=== JOGO DA VELHA ===");
-        System.out.println("Você é o X. A CPU é o O.");
+        System.out.println("Você é o X. O robô é o O.");
 
         while (!fimDeJogo) {
             exibirTabuleiro();
